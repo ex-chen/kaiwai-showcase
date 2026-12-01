@@ -23,6 +23,7 @@
   .card p { margin:0; font-size:13.5px; color:var(--grey); line-height:1.75; }
   .tag { display:inline-block; font-size:11.5px; color:#8a94a0; border:1px solid var(--line);
          border-radius:20px; padding:1px 9px; margin-left:8px; vertical-align:2px; }
+  .hint { font-size:12px; color:#9aa4af; margin:6px 0 0; }
   .fig { margin:28px 0 0; }
   .fig img { width:100%; border:1px solid var(--line); border-radius:8px; }
   footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--line);
@@ -37,23 +38,21 @@
   <p class="meta">37 个对象 · 12 个核心字段 · 7 个参数 + 3 个坐标 · 34 项自动一致性检查 · 外部样本 n=21</p>
 
   <div class="cards">
-    <a class="card" href="原型_展示版.html">
+    <a class="card" href="原型_展示版.html" target="_blank" rel="noopener noreferrer">
       <h2>交互原型<span class="tag">单文件 · 离线可跑</span></h2>
       <p>37 个对象在环面上的真实分布，点击可展开参数与证据层。已脱敏：对象以编号呈现，曲名与逐对象人文解读不公开。</p>
+      <p class="hint">文件约 2 MB，首次加载需等几秒；打开后点任意一个点即可展开。</p>
     </a>
-    <a class="card" href="00_论证地图_v3.pdf">
-      <h2>论证地图<span class="tag">一页 A4</span></h2>
+    <a class="card" href="00_论证地图_v3.pdf" target="_blank" rel="noopener noreferrer">
+      <h2>论证地图<span class="tag">一页 A4 · 0.2 MB</span></h2>
       <p>从「问题」到「验证」再到「失败与修正」的完整论证链，右侧是 37 个对象的真实 θ–φ 分布。</p>
     </a>
-    <a class="card" href="https://github.com/ex-chen/kaiwai-showcase/blob/main/docs/%E6%96%B9%E6%B3%95%E5%AF%BC%E8%AF%BB.md">
-      <h2>方法导读<span class="tag">10 分钟读完</span></h2>
-      <p>用连贯叙述重讲整条论证链：数据与样本边界、构念到参数、三条纪律、三层验证、失败与修正、可迁移方向。</p>
+    <a class="card" href="方法精选_17页.pdf" download>
+      <h2>方法精选<span class="tag">17 页 · 0.85 MB · 下载</span></h2>
+      <p>封面 + 中文摘要 + 从 244 页完整提案中抽出的 15 页原文，逐页保留原文页码，便于核对。</p>
+      <p class="hint">点击直接下载（浏览器内预览 PDF 会较慢）。</p>
     </a>
-    <a class="card" href="方法精选_17页.pdf">
-      <h2>方法精选<span class="tag">封面 + 中文摘要 + 15 页原文</span></h2>
-      <p>从 244 页完整提案中抽出的方法论证章节，逐页保留原文页码，便于核对。</p>
-    </a>
-    <a class="card" href="https://github.com/ex-chen/kaiwai-showcase">
+    <a class="card" href="https://github.com/ex-chen/kaiwai-showcase" target="_blank" rel="noopener noreferrer">
       <h2>仓库首页与可复算脚本</h2>
       <p>README、METHOD、脱敏参数表，以及 <code>scripts/verify.py</code>（12 项检查）与 <code>scripts/recompute.py</code>（重算派生坐标与统计）。</p>
     </a>
