@@ -26,7 +26,8 @@ data/derived_37.csv          脚本生成的派生表（θ / φ）
 data/summary.txt             重算生成的描述统计
 scripts/recompute.py         从参数表重算派生坐标与统计
 scripts/verify.py            12 项数据完整性检查
-docs/原型_展示版.html        单文件离线原型（脱敏：对象编号化，无曲名/歌词）
+docs/原型_轻量版.html        2D 轻量原型（约 11 KB，秒开，无需 WebGL）
+docs/原型_展示版.html        三维完整版（约 2 MB，需 WebGL）
 figures/                     数据链 / 环面总览 / 三维仪器视图
 METHOD.md                    方法细节：构念、变量、参数定义、验证设计、失败记录
 ```
